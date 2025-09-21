@@ -1,0 +1,58 @@
+{
+  "nse": {
+    "normalization": {
+      "stripPrefixes": ["NSE:", "BSE:", "NIFTY:"],
+      "defaultExchange": "NSE"
+    },
+    "mapping": {
+      "RELIANCE": "RELIANCE.NS",
+      "TCS": "TCS.NS",
+      "INFY": "INFY.NS",
+      "HDFCBANK": "HDFCBANK.NS",
+      "ICICIBANK": "ICICIBANK.NS",
+      "BHARTIARTL": "BHARTIARTL.NS",
+      "ITC": "ITC.NS",
+      "SBIN": "SBIN.NS",
+      "LT": "LT.NS",
+      "ASIANPAINT": "ASIANPAINT.NS",
+      "AXISBANK": "AXISBANK.NS",
+      "MARUTI": "MARUTI.NS",
+      "SUNPHARMA": "SUNPHARMA.NS",
+      "ULTRACEMCO": "ULTRACEMCO.NS",
+      "TITAN": "TITAN.NS",
+      "WIPRO": "WIPRO.NS",
+      "NESTLEIND": "NESTLEIND.NS",
+      "POWERGRID": "POWERGRID.NS",
+      "NTPC": "NTPC.NS",
+      "COALINDIA": "COALINDIA.NS",
+      "HCLTECH": "HCLTECH.NS",
+      "BAJFINANCE": "BAJFINANCE.NS",
+      "M&M": "M&M.NS",
+      "TECHM": "TECHM.NS",
+      "TATASTEEL": "TATASTEEL.NS",
+      "DIVISLAB": "DIVISLAB.NS",
+      "INDUSINDBK": "INDUSINDBK.NS",
+      "KOTAKBANK": "KOTAKBANK.NS",
+      "HINDALCO": "HINDALCO.NS",
+      "BAJAJFINSV": "BAJAJFINSV.NS",
+      "BRITANNIA": "BRITANNIA.NS",
+      "DRREDDY": "DRREDDY.NS",
+      "EICHERMOT": "EICHERMOT.NS",
+      "CIPLA": "CIPLA.NS",
+      "GRASIM": "GRASIM.NS",
+      "JSWSTEEL": "JSWSTEEL.NS",
+      "BPCL": "BPCL.NS",
+      "TATACONSUM": "TATACONSUM.NS",
+      "APOLLOHOSP": "APOLLOHOSP.NS",
+      "ADANIENT": "ADANIENT.NS",
+      "TRENT": "TRENT.NS"
+    }
+  },
+  "bse": {
+    "normalization": {
+      "stripPrefixes": ["BSE:", "NSE:"],
+      "defaultExchange": "BSE"
+    },
+    "mapping": {}
+  }
+}

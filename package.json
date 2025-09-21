@@ -1,0 +1,18 @@
+{
+  "name": "demo-recorder",
+  "version": "1.0.0",
+  "description": "Automated demo recording for trading analytics features",
+  "main": "demo-recorder.js",
+  "scripts": {
+    "record-indices": "node demo-recorder.js",
+    "install-playwright": "npx playwright install",
+    "test-setup": "node -e \"console.log('Demo recorder setup completed')\""
+  },
+  "dependencies": {
+    "playwright": "^1.40.0"
+  },
+  "devDependencies": {},
+  "keywords": ["demo", "recording", "playwright", "automation"],
+  "author": "Trading Analytics Team",
+  "license": "MIT"
+}

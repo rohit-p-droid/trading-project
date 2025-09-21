@@ -11,13 +11,39 @@ export const useGetTopIndices = () => {
     });
 }
 
-export const useGetTopGainersLosers = () => {
+export const useGetTopGainersLosers = (options = {}) => {
+    const { 
+        type = 'both', 
+        limit = 5, 
+        provider = 'reconciled',
+        exchange = 'NSE',
+        enabled = true 
+    } = options;
+
     return useQuery({
-        queryKey: ['topGainersLosers'],
-        queryFn: StockService.getTopGainersLosers,
-        select: (data) => {
-            return data.data;
-        }
+        queryKey: ['topGainersLosers', type, limit, provider, exchange],
+        queryFn: () => StockService.getTopGainersLosers({ 
+            type, 
+            limit, 
+            provider, 
+            exchange 
+        }),
+        select: (response) => {
+            // The service now returns the correct structure with data in 'data' field
+            if (response.statusCode === 200 && response.data) {
+                return response.data;
+            }
+            // Fallback for old format
+            if (response.message) {
+                return response.message;
+            }
+            return response;
+        },
+        enabled,
+        staleTime: 2 * 60 * 1000, // 2 minutes
+        cacheTime: 5 * 60 * 1000, // 5 minutes
+        refetchOnWindowFocus: true,
+        refetchInterval: 5 * 60 * 1000, // Refetch every 5 minutes
     });
 }
 
