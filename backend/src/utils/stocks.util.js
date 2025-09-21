@@ -1,0 +1,20 @@
+export const exchangePostfixMap = {
+    'NSE': '.NS',
+    'BSE': '.BO',
+    'NYSE': '',
+    'NASDAQ': '',
+    'TSX': '.TO',
+    'XLON': '.L',
+    'PAR': '.PA',
+    'FRA': '.F',
+    'ASX': '.AX',
+    'HKG': '.HK',
+    'TYO': '.T',
+    'SGX': '.SI',
+    'SSE': '.SS',
+    'SZSE': '.SZ',
+    'MTA': '.MI',
+    'BME': '.MC',
+    'STO': '.ST',
+};
+
