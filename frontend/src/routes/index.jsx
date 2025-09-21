@@ -12,6 +12,9 @@ const Login = lazy(
 const Register = lazy(
     () => import("../pages").then(module => ({ default: module.Register }))
 );
+const ChartPage = lazy(
+    () => import("../pages").then(module => ({ default: module.ChartPage }))
+);
 
 export const router = {
     path: "/",
@@ -38,6 +41,14 @@ export const router = {
             element: (
                 <LazyComponent>
                     <Login />
+                </LazyComponent>
+            )
+        },
+        {
+            path: "charts",
+            element: (
+                <LazyComponent>
+                    <ChartPage />
                 </LazyComponent>
             )
         },

@@ -81,7 +81,7 @@ app.get("/health", (req, res) => {
 
 // API routes
 import stockRoutes from "./routes/stock.route.js";
-import marketRoutes from "./routes/marketRoutes.js";
+import marketRoutes from "./routes/market.route.js";
 
 app.get("/", (req, res) => {
     return res.status(200).json({
