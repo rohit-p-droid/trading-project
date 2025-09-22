@@ -7,7 +7,7 @@
 
 import { useState, useEffect } from 'react';
 import { MagnifyingGlassIcon, ClockIcon } from '@heroicons/react/24/outline';
-import OHLCChart from '../components/charts/OHLCChart';
+import OHLCChart from '../../components/charts/OHLCChart';
 
 const ChartPage = () => {
   const [symbol, setSymbol] = useState('AAPL');

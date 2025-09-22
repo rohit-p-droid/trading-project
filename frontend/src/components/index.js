@@ -6,6 +6,7 @@ import SectionError from "./error/SectionError";
 import { LazyComponent } from "./LazyComponent";
 import UserSidebar from "./sidebar/UserSidebar";
 import SectionLoader from "./loader/SectionLoader";
+import OHLCChart from "./charts/OHLCChart";
 
 export {
     HomeNavbar,
@@ -16,5 +17,6 @@ export {
     SectionError,
     SectionLoader,
     LazyComponent,
+    OHLCChart,
 }
 
